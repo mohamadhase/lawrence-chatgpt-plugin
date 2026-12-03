@@ -1,0 +1,20 @@
+{
+  "name": "lawrence-print",
+  "interface": {
+    "displayName": "Lawrence Gifts & Printing"
+  },
+  "plugins": [
+    {
+      "name": "lawrence-print",
+      "source": {
+        "source": "local",
+        "path": "./plugins/lawrence-print"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
