@@ -11,6 +11,7 @@ The staff of [Lawrence Gifts & Printing](https://web-production-22cb61b2.up.rail
 plugins/lawrence-print/
   plugin.json                        name, description, icon
   mcp.json                           the shop's AI address (OAuth sign-in)
+  .codex-plugin/plugin.json, .mcp.json   the same, in the layout the ChatGPT desktop app reads today
   skills/                            ready-made jobs: start, orders, new-order,
                                      edit-order-design, recreate-design, catalog-change
   assets/                            icon and logo

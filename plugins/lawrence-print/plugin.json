@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "lawrence-print",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Run the Lawrence Gifts & Printing shop admin from ChatGPT: orders, designs, templates and the catalog.",
   "author": {
     "name": "Lawrence Gifts & Printing",
@@ -10,7 +10,12 @@
   "homepage": "https://github.com/mohamadhase/lawrence-chatgpt-plugin",
   "repository": "https://github.com/mohamadhase/lawrence-chatgpt-plugin",
   "license": "MIT",
-  "keywords": ["printing", "orders", "nablus", "admin"],
+  "keywords": [
+    "printing",
+    "orders",
+    "nablus",
+    "admin"
+  ],
   "extensions": {
     "com.openai": {
       "onboardingSkill": "./skills/start/SKILL.md",
@@ -20,7 +25,10 @@
         "longDescription": "For the staff of Lawrence Gifts & Printing (Nablus). Sign in with your staff account, then see and update orders, place an order for a client from WhatsApp or the phone, fix a design on an order, turn an old design into a template, and change products and prices. Every change uses your own staff permissions and is written to the shop's audit log. Staff accounts only: without one, sign-in is refused.",
         "developerName": "Lawrence Gifts & Printing",
         "category": "Productivity",
-        "capabilities": ["Read", "Write"],
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
         "websiteURL": "https://web-production-22cb61b2.up.railway.app",
         "defaultPrompt": [
           "شو في طلبات اليوم؟",
