@@ -15,4 +15,14 @@ Follow the server's «Placing an order for a client» steps. In short:
 6. **Confirm the summary with the user** (items, total, pickup/delivery, contact), then `place_order`.
 7. Show the links from the answer: the order in the admin, the WhatsApp message text, the tracking link. Never give an editor/design link (it only opens in this session).
 
-Prices come from the shop; never invent or change a price while placing an order.
+## Nothing in the catalog fits: «تصميم حر» (free design)
+
+When the client wants something no product covers (a poster, a menu, a card of any size, several pages):
+
+1. Ask the size of each page (cm), how many pages, what to print it on (the item name, e.g. «بوستر A3 كانفس»), and the price the staff member agreed with the client.
+2. `start_design` with product `free-design` (no template), then `set_design_pages` with the pages (`widthMm`, `heightMm` each; A4 = 210 × 297, A3 = 297 × 420, A3+ = 329 × 483).
+3. Design every page as separate layers, as above; `preview_design` shows all pages.
+4. `add_to_order_draft` with `selections`: `item_name`, `unit_price` in agorot (45 ₪ = 4500) and an optional `item_note` for the print team. It is refused without name and price.
+5. Confirm and `place_order` as usual.
+
+Prices come from the shop; never invent or change a price while placing an order. The only exception is the free design, whose price the staff member tells you.
