@@ -3,7 +3,7 @@
   "mcpServers": {
     "lawrence": {
       "type": "streamable-http",
-      "url": "https://web-production-22cb61b2.up.railway.app/api/mcp"
+      "url": "https://lawrenceprint.com/api/mcp"
     }
   }
 }

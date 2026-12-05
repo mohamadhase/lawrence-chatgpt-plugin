@@ -14,4 +14,4 @@ description: First steps with the Lawrence shop plugin — connect, check who yo
    - «حوّل تصميم قديم لقالب» — rebuild an old design as a template (skill `recreate-design`)
    - «غيّر سعر / صورة منتج» — catalog changes (skill `catalog-change`)
 
-The shop server also sends its full working rules with every session; follow them. Speak Arabic with the shop's staff unless they write in English.
+The shop server sends short working rules with every session; for the full steps of a job call `get_workflow` with its topic (recreate_template, edit_template, psd_import, staff_order, free_design, edit_order_design, catalog, settings). Follow them. Speak Arabic with the shop's staff unless they write in English.

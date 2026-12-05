@@ -1,6 +1,6 @@
 # معرض لورنس · Lawrence Gifts & Printing — ChatGPT plugin
 
-The staff of [Lawrence Gifts & Printing](https://web-production-22cb61b2.up.railway.app) (Nablus) use this plugin to run the shop from ChatGPT: orders, client orders from WhatsApp, fixing a design on an order, turning old designs into templates, and catalog changes.
+The staff of [Lawrence Gifts & Printing](https://lawrenceprint.com) (Nablus) use this plugin to run the shop from ChatGPT: orders, client orders from WhatsApp, fixing a design on an order, turning old designs into templates, and catalog changes.
 
 **Staff only.** The plugin is public, but it holds no secrets. Every action needs a sign-in with a shop staff account and a press on «اسمح». Staff accounts are made by the owner; there is no public sign-up.
 
@@ -33,7 +33,7 @@ Then open the ChatGPT desktop app → Plugins → install «معرض لورنس 
 
 **Business workspace** (to give it to staff): Admin Console → Plugins → Add → Import marketplace → this repo URL, path empty, branch `main`. It syncs daily.
 
-**Without the plugin** (web and phone): ChatGPT → Settings → Apps & connectors → add a custom connector with `https://web-production-22cb61b2.up.railway.app/api/mcp`, then sign in.
+**Without the plugin** (web and phone): ChatGPT → Settings → Apps & connectors → add a custom connector with `https://lawrenceprint.com/api/mcp`, then sign in.
 
 ## First use
 
