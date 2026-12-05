@@ -8,8 +8,8 @@ description: Place an order for a client who asked outside the website (WhatsApp
 Call `get_workflow` with `staff_order` (or `free_design`) and follow it. In short:
 
 1. Ask only what is missing: the product, the client's text and photos, the quantity and options, pickup (which branch) or delivery (zone and address), the channel (whatsapp, instagram, facebook, phone, walk_in, other), and the client's name and phone if they gave them (both optional; no phone means no tracking link).
-2. Product: `list_products`. Design: `list_templates` with the product's slug — show the user 3–5 fitting templates with their pictures (`get_image`) and let them pick, or start blank.
-3. `start_design` (product, template) → designId. `get_design` shows its layers; `edit_design` puts the client's words and photos in as **separate layers** (text layers in a shop font; photos via `upload_image` purpose `template_photo`, then the `photo` op). Never flatten the design into one picture.
+2. Product: `list_products`. Design: `list_templates` with the product's slug — show the user the product's templates in one picture (`template_sheet`) and let them pick by number, or start blank.
+3. `start_design` (product, template, and `fill` with the client's name, year and photo for the template's slots, `preview: true`) → designId and the picture. `get_design` shows its layers; `edit_design` puts the client's words and photos in as **separate layers** (text layers in a shop font; photos via `upload_image` purpose `template_photo`, then the `photo` op). Never flatten the design into one picture.
 4. `edit_design` with `preview: true` (or `preview_design`) and show the picture. Fix and preview again if the user asks (a few rounds at most).
 5. `add_to_order_draft` (designId, quantity, options). More items: repeat from step 2. `get_order_draft` shows the cart.
 6. **Confirm the summary with the user** (items, total, pickup/delivery, contact), then `place_order`.
